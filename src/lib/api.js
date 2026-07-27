@@ -1,9 +1,10 @@
 import axios from 'axios';
 
-const BACKEND_URL = 'http://localhost:5000';
+//const BACKEND_URL = 'http://localhost:5000';
+const BACKEND_URL = 'https://voyil-backend.onrender.com';
 export const API = `${BACKEND_URL}/api`;
 
-const ADMIN_KEY = 'aevum.admin_token';
+const ADMIN_KEY = 'voyil.admin_token';
 
 export const getAdminToken = () => localStorage.getItem(ADMIN_KEY) || '';
 export const setAdminToken = (t) => {

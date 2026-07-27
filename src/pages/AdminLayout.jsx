@@ -7,7 +7,7 @@ import {
   LogOut,
   Sparkles,
 } from 'lucide-react';
-
+import Logo from '../assets/logo.jpeg';
 const NAV = [
   { to: '/', label: 'Overview', icon: LayoutDashboard, end: true },
   { to: '/bookings', label: 'Bookings', icon: CalendarCheck },
@@ -21,11 +21,11 @@ export default function AdminLayout({ onSignOut }) {
         <aside className="hidden lg:flex sticky top-0 h-screen w-[240px] shrink-0 flex-col border-r border-white/5 bg-[#08130f]/70 backdrop-blur-xl">
           <div className="px-5 pt-6 pb-5 flex items-center gap-2.5">
             <span className="h-9 w-9 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center">
-              <ShieldCheck size={18} className="text-emerald-400" />
+              <img src={Logo} alt="Logo" width={36} height={36} className="rounded-lg object-cover" />
             </span>
             <div className="leading-tight">
               <p className="text-[14px] font-extrabold tracking-tight">
-                Aevum <span className="text-emerald-400">Admin</span>
+                VOYIL <span className="text-emerald-400">Admin</span>
               </p>
               <p className="text-[10px] uppercase tracking-[0.14em] text-zinc-500 font-bold">
                 Staff console
@@ -95,7 +95,7 @@ function MobileBar({ onSignOut }) {
           <ShieldCheck size={16} className="text-emerald-400" />
         </span>
         <span className="text-[13px] font-extrabold tracking-tight">
-          Aevum Admin
+          VOYIL Admin
         </span>
       </button>
       <div className="flex items-center gap-1">

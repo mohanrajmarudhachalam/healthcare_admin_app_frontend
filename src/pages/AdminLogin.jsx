@@ -58,7 +58,7 @@ export default function AdminLogin({ onLoggedIn }) {
               Staff console
             </p>
             <h1 className="text-[22px] font-extrabold tracking-tight leading-tight text-zinc-50">
-              Aevum Admin
+              VOYIL Admin
             </h1>
           </div>
         </div>
